@@ -1,5 +1,5 @@
 {
-  "name": "origin-ui-mcp",
+  "name": "@iflow-mcp/kelvinchng_origin-ui-mcp",
   "version": "1.0.0",
   "description": "MCP server for OriginUI components with search and installation capabilities",
   "main": "dist/index.js",
